@@ -1,4 +1,4 @@
-# Encouraging-more-intensive-credit-card-usage-among-customers-through-persona-analysis
+# Encouraging more intensive credit card usage among customers through persona analysis
 RevoBank is a fictitious bank that offers various products, such as credit cards, to its customers.Increasing the number of loyal customers will drive greater credit card usage, facilitated by an understanding of customer characteristics and behavior
 # Business Problem :
 How RevoBank increase the number of credit card transactions per active cardholder by 10% over the next 6 months (June to November 2025), by targeting the customer segment with the greatest growth potential
